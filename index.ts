@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import {
   Content,
   ContentResult,
@@ -77,7 +78,7 @@ mcp.addTool({
       };
     } catch (error) {
       console.error("Error retrieving content from the clipboard:", error);
-      throw new UserError("Error retrieving content from the clipboard.", error);
+      throw new UserError("Error retrieving content from the clipboard.");
     }
   },
 });
